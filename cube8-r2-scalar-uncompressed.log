@@ -1,0 +1,4 @@
+DOLFINx=0.11.0 io4dolfinx=2.2.0 h5py=3.16.0 HDF5=1.14.6 mpio=True
+MPI=MPICH Version:      5.0.1 ranks=2 cells=3072 nodes=4913 fields=1 filters={}
+mesh_write_s=0.015888
+Verified 512 timestamps and changing values

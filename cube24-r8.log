@@ -1,0 +1,4 @@
+DOLFINx=0.11.0 io4dolfinx=2.2.0 h5py=3.16.0 HDF5=1.14.6 mpio=True
+MPI=MPICH Version:      5.0.1 ranks=8 cells=82944 nodes=117649 filters={'compression': 'gzip', 'compression_opts': 4, 'shuffle': True}
+mesh_write_s=0.069954
+Verified 120 timestamps and changing values
